@@ -20,7 +20,7 @@
 
 ## Ссылки
 
-- Доска проекта: [ссылка на GitHub Projects](https://github.com/users/halcyonmw/projects/1/views/1) · [Бэклог](https://github.com/users/halcyonmw/projects/1/views/2) · [Эпики](https://github.com/users/halcyonmw/projects/1/views/3)
+- Доска проекта: [ссылка на GitHub Projects](https://github.com/users/halcyonmw/projects/1/views/1) · [Задачи ЛР 2](https://github.com/users/halcyonmw/projects/1/views/2) · [Бэклог](https://github.com/users/halcyonmw/projects/1/views/4) · [Эпики](https://github.com/users/halcyonmw/projects/1/views/3)
 - [Требования и MVP](docs/requirements.md) · [WBS](docs/wbs.md) · [Критерии готовности](docs/definition-of-done.md) · [Качество данных](docs/data-quality.md)
 - Устав проекта: [docs/charter.md](docs/charter.md)
 - Риски и качество: [реестр рисков](docs/risk-register.md), [план качества](docs/quality-plan.md), [правила работы с репозиторием](CONTRIBUTING.md)
