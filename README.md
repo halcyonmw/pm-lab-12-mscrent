@@ -26,9 +26,9 @@
 | Замечания по ЛР 1 и переход к ЛР 2 | [#27](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/27), #28 | [Журнал ИИ](docs/ai-usage.md#8-журнал), роли и статус в [PR #57](https://github.com/halcyonmw/pm-lab-12-mscrent/pull/57) |
 | Содержание и план работ | #29–33, #39 | [Требования и MVP](docs/requirements.md), [WBS](docs/wbs.md), [устав 1.1](docs/charter.md) и [риски](docs/risk-register.md) в [PR #57](https://github.com/halcyonmw/pm-lab-12-mscrent/pull/57) |
 | Данные и анализ | #34–38 | [Критерии готовности](docs/definition-of-done.md), [профиль](docs/data-quality.md), [карта](docs/img/rent.png) и [HTML для скачивания](docs/maps/rent.html) в [PR #56](https://github.com/halcyonmw/pm-lab-12-mscrent/pull/56) |
-| Обзор и выпуск | [#40](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/40) | [Повестка](docs/meetings/lab2-agenda.md) и вопросы для согласования |
+| Обзор и выпуск | [#40](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/40) | [Протокол обзора](docs/meetings/meeting-2-review.md) и [релиз v0.2-scope](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.2-scope) |
 
-В бэклоге продукта отдельно ведутся эпики #41–46, истории #47–51 и вопросы по данным #52–55. Часть этих задач рассчитана на следующие лабораторные работы.
+Эпики #41–46 и истории #47–51 переходят в планирование ЛР 3. Из вопросов по данным за пределами MVP остаётся [поиск второго среза для годового сравнения](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/55).
 
 ## Ссылки
 
@@ -47,7 +47,7 @@
 | ЛР | Тема | Главные результаты | Релиз | Задание | Статус |
 |---|---|---|---|---|---|
 | 1 | Инициация проекта | Командный договор, бизнес-обоснование, устав, стейкхолдеры и RACI, реестр рисков, доска задач | [`v0.1-initiation`](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.1-initiation) | [lab-1](docs/tasks/lab-1-assignment.md) | принята |
-| 2 | Требования, содержание проекта и данные | Бэклог с эпиками и историями, WBS, DoR и DoD, реестр источников, отчёт о качестве данных, первые карты | `v0.2-scope` | [lab-2](docs/tasks/lab-2-assignment.md) | в работе |
+| 2 | Требования, содержание проекта и данные | Бэклог с эпиками и историями, WBS, DoR и DoD, реестр источников, отчёт о качестве данных, первые карты | [`v0.2-scope`](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.2-scope) | [lab-2](docs/tasks/lab-2-assignment.md) | сдана |
 | 3 | Планирование: оценка, календарный план, ресурсы и бюджет | Оценки, критический путь, календарный план с буфером, ресурсы, релизный план, бюджет и окупаемость, план коммуникаций, план Sprint 1 | `v0.3-plan` | [lab-3](docs/tasks/lab-3-assignment.md) | не начата |
 | 4 | Риски, качество и организация разработки | Реестр рисков с Монте-Карло и деревом решений, правовые риски, план качества, правила ветки `main`, CI, выполненный Sprint 1, статус-отчёт | `v0.4` | [lab-4](docs/tasks/lab-4-assignment.md) | не начата |
 | 5 | Исполнение, мониторинг и управление изменениями | Sprint 2–3, метрики хода проекта, запросы на изменение | `v0.5`, `v0.6-mvp` | появится позже | не начата |
