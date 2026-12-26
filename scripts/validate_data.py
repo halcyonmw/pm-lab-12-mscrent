@@ -19,18 +19,23 @@ RULES = json.loads((ROOT / "data" / "validation.json").read_text(encoding="utf-8
 def check_layer(name: str, rule: dict) -> list[str]:
     path = PROCESSED / f"{name}.gpkg"
     if not path.exists():
-        return [f"нет файла {path.relative_to(ROOT)}"]
+        return [f"нет файла {path.name}"]
     errors = []
     size_mb = path.stat().st_size / 1024 / 1024
     if size_mb > RULES.get("max_file_mb", 10):
         errors.append(f"файл {size_mb:.1f} МБ больше {RULES['max_file_mb']} МБ")
-    gdf = gpd.read_file(path)
+    try:
+        gdf = gpd.read_file(path)
+    except (OSError, ValueError, RuntimeError) as exc:
+        return [f"не удалось прочитать {path.name}: {exc}"]
     if gdf.crs is None:
         errors.append("не задана система координат")
     elif RULES.get("crs") and gdf.crs != RULES["crs"]:
         errors.append(f"система координат {gdf.crs.to_string()}, ожидается {RULES['crs']}")
     if len(gdf) < rule.get("min_count", 1):
         errors.append(f"объектов {len(gdf)}, ожидается не меньше {rule['min_count']}")
+    if "max_count" in rule and len(gdf) > rule["max_count"]:
+        errors.append(f"объектов {len(gdf)}, ожидается не больше {rule['max_count']}")
     if gdf.geometry.isna().any() or gdf.is_empty.any():
         errors.append(f"пустых геометрий: {int(gdf.geometry.isna().sum() + gdf.is_empty.sum())}")
     invalid = int((~gdf.is_valid).sum())
@@ -43,6 +48,8 @@ def check_layer(name: str, rule: dict) -> list[str]:
     for col in rule.get("required", []):
         if col not in gdf.columns:
             errors.append(f"нет обязательного поля {col}")
+        elif gdf[col].fillna("").astype(str).str.strip().eq("").any():
+            errors.append(f"пустые значения в {col}")
     id_cols = rule.get("id")
     if id_cols and all(c in gdf.columns for c in id_cols):
         dups = int(gdf.duplicated(id_cols).sum())
@@ -57,9 +64,6 @@ def check_layer(name: str, rule: dict) -> list[str]:
 
 
 def main() -> int:
-    if not any(PROCESSED.glob("*.gpkg")):
-        print("В data/processed пока нет слоёв, проверка пропущена")
-        return 0
     failed = 0
     for name, rule in RULES["layers"].items():
         errors = check_layer(name, rule)
