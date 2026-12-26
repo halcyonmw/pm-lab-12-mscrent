@@ -1,9 +1,40 @@
 {
   "crs": "EPSG:4326",
-  "bbox": [36.7, 55.1, 38.1, 56.1],
+  "bbox": [
+    37.25,
+    55.4,
+    38.05,
+    55.95
+  ],
   "max_file_mb": 10,
   "layers": {
-    "districts": {"geometry": ["Polygon", "MultiPolygon"], "min_count": 15, "id": ["key"], "required": ["key", "name"]},
-    "reference": {"geometry": ["Point"], "min_count": 1, "id": ["qid"], "required": ["qid"]}
+    "districts": {
+      "geometry": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "min_count": 15,
+      "id": [
+        "key"
+      ],
+      "required": [
+        "key",
+        "name"
+      ],
+      "max_count": 15
+    },
+    "reference": {
+      "geometry": [
+        "Point"
+      ],
+      "min_count": 1,
+      "id": [
+        "qid"
+      ],
+      "required": [
+        "qid"
+      ],
+      "max_count": 1
+    }
   }
 }
