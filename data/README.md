@@ -33,3 +33,13 @@ python -m venv .venv
 Суммы CSV при повторном локальном запуске с чистой папкой совпали. Проверены Python 3.13, GeoPandas 1.2.1, pandas 3.1.2, Shapely 2.2.0 и Matplotlib 3.11.2. Двоичные файлы GeoPackage могут различаться временем записи. Для них сравнивайте геометрию, ключи и CRS.
 
 Границы и производная пространственная база — [© участники OpenStreetMap](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Другие источники и ограничения описаны в [реестре](sources.md).
+
+## Передача результатов
+
+| Файлы в processed | Основание и способ передачи |
+|---|---|
+| rent.csv | Обезличенные фактические поля из DS-01. В карточке версии v4 указана CC0. Не публикуем исходные карточки, фотографии, персональные сведения и ссылки |
+| reference.gpkg | Координаты DS-03, [Wikidata CC0](https://www.wikidata.org/wiki/Wikidata:Licensing) |
+| districts.gpkg, district_summary.csv и segments.csv | Для пространственной базы и агрегатов, отобранных по связанным границам, сохраняем [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) и авторство [участников OpenStreetMap](https://www.openstreetmap.org/copyright) |
+
+Вместе с картами передаём ссылку на [производную базу](processed/) и [описание источников](sources.md). Преобразования доступны в [02](../notebooks/02_data_profiling.ipynb) и [03](../notebooks/03_spatial_analysis.ipynb). Для Colab скопируйте также папку src в корень проекта рядом с data и notebooks. Веб-карта работает из файла. Права на изображения и тексты поставщика не передаются. Перед публикацией других полей нужно решить [вопрос #92](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/92).

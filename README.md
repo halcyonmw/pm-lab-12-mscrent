@@ -4,9 +4,7 @@
 
 **Вариант:** 12 Анализ рынка аренды недвижимости · **Город / регион:** Москва
 
-<!-- С ЛР 4: значок автопроверки. Замените OWNER/REPO на свой репозиторий и уберите знаки комментария вокруг строки ниже.
-![ci](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)
--->
+[![ci](https://github.com/halcyonmw/pm-lab-12-mscrent/actions/workflows/ci.yml/badge.svg)](https://github.com/halcyonmw/pm-lab-12-mscrent/actions/workflows/ci.yml)
 
 ## Команда
 
@@ -29,6 +27,27 @@
 | Обзор и выпуск | [#40](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/40) | [Протокол обзора](docs/meetings/meeting-2-review.md) и [релиз v0.2-scope](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.2-scope) |
 
 Эпики #41–46 и истории #47–51 переходят в планирование ЛР 3. Из вопросов по данным за пределами MVP остаётся [поиск второго среза для годового сравнения](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/55).
+
+## ЛР 4. Риски, качество и Sprint 1
+
+[Задачи ЛР 4](https://github.com/users/halcyonmw/projects/1/views/8) · [Sprint 1](https://github.com/users/halcyonmw/projects/1/views/6) · [Сравнение ставок](https://github.com/halcyonmw/pm-lab-12-mscrent/blob/9429499/docs/rates.md)
+
+| Участник | Роли в ЛР 4 | Зона ответственности |
+|---|---|---|
+| @halcyonmw | Менеджер, владелец продукта | Прогноз срока, реестр, проверка цен и выпуск |
+| @wwind01 | Технический лидер, ответственный за качество | Геослои, тесты, правила и условия передачи данных |
+
+- [Реестр рисков](docs/risk-register.md) · [Моделирование](notebooks/05_risk_monte_carlo.ipynb) · [График](docs/img/monte_carlo.png).
+- [План качества](docs/quality-plan.md) · [Правила main](docs/adr/ADR-002-release-controls.md) · [Проверка CI](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/77).
+- [Материалы обзора](docs/meetings/meeting-4-review.md) и [техническая ретроспектива](docs/meetings/meeting-4-retro.md).
+
+## Источники данных
+
+- [ЦИАН через beldmian / Kaggle v4](https://www.kaggle.com/datasets/beldmian/moscow-rent-cian-with-images/versions/4) · июнь 2026 года. В карточке архива указана CC0. В результатах нет текстов объявлений, контактов и фотографий.
+- [© участники OpenStreetMap](https://www.openstreetmap.org/copyright) · границы и производная пространственная база по [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+- [Wikidata Q41116](https://www.wikidata.org/wiki/Q41116) · координаты Красной площади, CC0.
+
+[Поставщики и версии](data/sources.md) · [Файлы и условия повторного использования](data/README.md) · [Условия использования кода](LICENSE)
 
 ## Ссылки
 
