@@ -4,9 +4,7 @@
 
 **Вариант:** 12 Анализ рынка аренды недвижимости · **Город / регион:** Москва
 
-<!-- С ЛР 4: значок автопроверки. Замените OWNER/REPO на свой репозиторий и уберите знаки комментария вокруг строки ниже.
-![ci](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)
--->
+[![ci](https://github.com/halcyonmw/pm-lab-12-mscrent/actions/workflows/ci.yml/badge.svg)](https://github.com/halcyonmw/pm-lab-12-mscrent/actions/workflows/ci.yml)
 
 ## Команда
 
@@ -39,6 +37,27 @@
 
 Эпики #41–46 и истории #47–51 переходят в планирование ЛР 3. Из вопросов по данным за пределами MVP остаётся [поиск второго среза для годового сравнения](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/55).
 
+## ЛР 4. Риски, качество и Sprint 1
+
+[Задачи ЛР 4](https://github.com/users/halcyonmw/projects/1/views/8) · [Sprint 1](https://github.com/users/halcyonmw/projects/1/views/6) · [Сравнение ставок](https://github.com/halcyonmw/pm-lab-12-mscrent/blob/9429499/docs/rates.md)
+
+| Участник | Роли в ЛР 4 | Зона ответственности |
+|---|---|---|
+| @halcyonmw | Менеджер, владелец продукта | Прогноз срока, реестр, проверка цен и выпуск |
+| @wwind01 | Технический лидер, ответственный за качество | Геослои, тесты, правила и условия передачи данных |
+
+- [Реестр рисков](docs/risk-register.md) · [Моделирование](notebooks/05_risk_monte_carlo.ipynb) · [График](docs/img/monte_carlo.png).
+- [План качества](docs/quality-plan.md) · [Правила main](docs/adr/ADR-002-release-controls.md) · [Проверка CI](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/77).
+- [Итоги обзора](docs/meetings/meeting-4-review.md) · [ретроспектива](docs/meetings/meeting-4-retro.md) · [статус-отчёт №1](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/96).
+
+## Источники данных
+
+- [ЦИАН через beldmian / Kaggle v4](https://www.kaggle.com/datasets/beldmian/moscow-rent-cian-with-images/versions/4) · июнь 2026 года. В карточке архива указана CC0. В результатах нет текстов объявлений, контактов и фотографий.
+- [© участники OpenStreetMap](https://www.openstreetmap.org/copyright) · границы и производная пространственная база по [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+- [Wikidata Q41116](https://www.wikidata.org/wiki/Q41116) · координаты Красной площади, CC0.
+
+[Поставщики и версии](data/sources.md) · [Файлы и условия повторного использования](data/README.md) · [Условия использования кода](LICENSE)
+
 ## Ссылки
 
 - Устав проекта: [docs/charter.md](docs/charter.md)
@@ -58,7 +77,7 @@
 | 1 | Инициация проекта | Командный договор, бизнес-обоснование, устав, стейкхолдеры и RACI, реестр рисков, доска задач | [`v0.1-initiation`](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.1-initiation) | [lab-1](docs/tasks/lab-1-assignment.md) | принята |
 | 2 | Требования, содержание проекта и данные | Бэклог с эпиками и историями, WBS, DoR и DoD, реестр источников, отчёт о качестве данных, первые карты | [`v0.2-scope`](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.2-scope) | [lab-2](docs/tasks/lab-2-assignment.md) | сдана |
 | 3 | Планирование: оценка, календарный план, ресурсы и бюджет | Оценки, критический путь, календарный план с буфером, ресурсы, релизный план, бюджет и окупаемость, план коммуникаций, план Sprint 1 | [`v0.3-plan`](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.3-plan) | [lab-3](docs/tasks/lab-3-assignment.md) | сдана |
-| 4 | Риски, качество и организация разработки | Реестр рисков с Монте-Карло и деревом решений, правовые риски, план качества, правила ветки `main`, CI, выполненный Sprint 1, статус-отчёт | `v0.4` | [lab-4](docs/tasks/lab-4-assignment.md) | в работе |
+| 4 | Риски, качество и организация разработки | Реестр рисков с Монте-Карло и деревом решений, правовые риски, план качества, правила ветки `main`, CI, выполненный Sprint 1, статус-отчёт | [`v0.4`](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.4) | [lab-4](docs/tasks/lab-4-assignment.md) | сдана |
 | 5 | Исполнение, мониторинг и управление изменениями | Sprint 2–3, метрики хода проекта, запросы на изменение | `v0.5`, `v0.6-mvp` | появится позже | не начата |
 | 6 | Завершение, релиз и защита | Финальный релиз, итоговый отчёт, ретроспектива проекта, защита | `v1.0` | появится позже | не начата |
 

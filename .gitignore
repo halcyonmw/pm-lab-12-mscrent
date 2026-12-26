@@ -25,3 +25,4 @@ data/raw/*
 .pytest_cache/
 .ruff_cache/
 monte_carlo.png
+!docs/img/monte_carlo.png
