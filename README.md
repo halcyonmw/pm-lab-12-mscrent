@@ -39,7 +39,7 @@
 
 - [Реестр рисков](docs/risk-register.md) · [Моделирование](notebooks/05_risk_monte_carlo.ipynb) · [График](docs/img/monte_carlo.png).
 - [План качества](docs/quality-plan.md) · [Правила main](docs/adr/ADR-002-release-controls.md) · [Проверка CI](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/77).
-- [Материалы обзора](docs/meetings/meeting-4-review.md) и [техническая ретроспектива](docs/meetings/meeting-4-retro.md).
+- [Итоги обзора](docs/meetings/meeting-4-review.md) · [ретроспектива](docs/meetings/meeting-4-retro.md) · [статус-отчёт №1](https://github.com/halcyonmw/pm-lab-12-mscrent/issues/96).
 
 ## Источники данных
 
@@ -68,7 +68,7 @@
 | 1 | Инициация проекта | Командный договор, бизнес-обоснование, устав, стейкхолдеры и RACI, реестр рисков, доска задач | [`v0.1-initiation`](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.1-initiation) | [lab-1](docs/tasks/lab-1-assignment.md) | принята |
 | 2 | Требования, содержание проекта и данные | Бэклог с эпиками и историями, WBS, DoR и DoD, реестр источников, отчёт о качестве данных, первые карты | [`v0.2-scope`](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.2-scope) | [lab-2](docs/tasks/lab-2-assignment.md) | сдана |
 | 3 | Планирование: оценка, календарный план, ресурсы и бюджет | Оценки, критический путь, календарный план с буфером, ресурсы, релизный план, бюджет и окупаемость, план коммуникаций, план Sprint 1 | `v0.3-plan` | [lab-3](docs/tasks/lab-3-assignment.md) | не начата |
-| 4 | Риски, качество и организация разработки | Реестр рисков с Монте-Карло и деревом решений, правовые риски, план качества, правила ветки `main`, CI, выполненный Sprint 1, статус-отчёт | `v0.4` | [lab-4](docs/tasks/lab-4-assignment.md) | не начата |
+| 4 | Риски, качество и организация разработки | Реестр рисков с Монте-Карло и деревом решений, правовые риски, план качества, правила ветки `main`, CI, выполненный Sprint 1, статус-отчёт | [`v0.4`](https://github.com/halcyonmw/pm-lab-12-mscrent/releases/tag/v0.4) | [lab-4](docs/tasks/lab-4-assignment.md) | сдана |
 | 5 | Исполнение, мониторинг и управление изменениями | Sprint 2–3, метрики хода проекта, запросы на изменение | `v0.5`, `v0.6-mvp` | появится позже | не начата |
 | 6 | Завершение, релиз и защита | Финальный релиз, итоговый отчёт, ретроспектива проекта, защита | `v1.0` | появится позже | не начата |
 
